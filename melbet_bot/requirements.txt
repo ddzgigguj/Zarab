@@ -1,0 +1,11 @@
+# Telegram клиент для парсинга сообщений
+telethon==1.36.0
+
+# Браузерная автоматизация
+playwright==1.49.0
+
+# Дополнительно (уже встроены в Python)
+# asyncio
+# logging
+# re
+# dataclasses
